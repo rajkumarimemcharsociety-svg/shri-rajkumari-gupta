@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 
 import ScholarshipPage from "./pages/ScholarshipPage";
+import GSTConsultancyPage from "./pages/GSTConsultancyPage";
 import SamuhikVivahPage from "./pages/SamuhikVivahPage";
 import WomensTrainingPage from "./pages/WomensTrainingPage";
 import BloodDonationPage from "./pages/BloodDonationPage";
@@ -70,6 +71,14 @@ const works = [
     icon: HeartHandshake,
     link: "/blood-donation-camp",
     linkText: "View photos & videos",
+  },
+    {
+    title: " GST & Other Laws",
+    description:
+      "Free consultation and shared learning in GST and other laws since 2017.",
+    icon: BookOpen,
+    link: "/gst-consultancy",
+    linkText: "Explore GST Consultancy",
   },
 ];
 
@@ -1013,6 +1022,7 @@ export default function App() {
     <Routes>
       <Route path="/" element={<HomePage />} />
       <Route path="/scholarships" element={<ScholarshipPage />} />
+      <Route path="/gst-consultancy" element={<GSTConsultancyPage />} />
       <Route path="/samuhik-vivah" element={<SamuhikVivahPage />} />
       <Route path="/womens-skill-training" element={<WomensTrainingPage />} />
       <Route path="/blood-donation-camp" element={<BloodDonationPage />} />
