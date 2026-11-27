@@ -228,3 +228,12 @@
     transform: none;
   }
 }
+
+.donation-qr-image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}

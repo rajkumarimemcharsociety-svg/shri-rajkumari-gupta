@@ -8,6 +8,7 @@ import {
   Info,
 } from "lucide-react";
 import "./DonationSection.css";
+import donationQR from "../assets/donation-qr.jpeg.jpeg";
 
 const benefits = [
   {
@@ -72,18 +73,17 @@ export default function DonationSection() {
 
             <div>
               <h3>Scan & Donate</h3>
-              <p>Official payment QR coming soon</p>
+              
             </div>
           </div>
 
-          <div
-            className="demo-qr"
-            role="img"
-            aria-label="Demo QR placeholder. Not a valid payment code."
-          >
-            <QrCode size={112} strokeWidth={1.4} />
-            <span>DEMO ONLY</span>
-          </div>
+          <div className="demo-qr">
+  <img
+    src={donationQR}
+    alt="Official donation QR code"
+    className="donation-qr-image"
+  />
+</div>
 
           <div className="donation-account">
             <ShieldCheck size={24} />
@@ -91,21 +91,12 @@ export default function DonationSection() {
             <div>
               <strong>Donation payments</strong>
               <p>
-                Official society payment details will be
-                displayed after verification.
+                Official society Verified payment 
               </p>
             </div>
           </div>
 
-          <div className="donation-notice">
-            <Info size={21} />
-
-            <p>
-              This is a demonstration only. Payments are
-              not enabled. Please do not transfer money
-              using this placeholder.
-            </p>
-          </div>
+          
 
           <div className="donation-footer">
             <Heart size={17} />

@@ -345,8 +345,8 @@ function HomePage() {
   />
 
   <span className="brand-name">
-    <strong>SHRI RAJKUMARI GUPTA</strong>
-    <small>Memorial &amp; Charitable Society</small>
+    <strong>SMT. RAJKUMARI GUPTA</strong>
+    <small>Memorial  Charitable Society</small>
   </span>
 </a>
 
@@ -770,7 +770,7 @@ function HomePage() {
 
           <div className="story-grid">
             <article className="story-card">
-              <span className="quote-mark"><CalendarHeart size={25} /></span>
+              
               <h3>2012 · Samuhik Vivah</h3>
               <p>
                 The society's first group marriage initiative was
@@ -781,7 +781,7 @@ function HomePage() {
             </article>
 
             <article className="story-card">
-              <span className="quote-mark"><Scissors size={25} /></span>
+              
               <h3>2019 · Training Centre</h3>
               <p>
                 Short-term basic and advanced training began for
@@ -791,7 +791,7 @@ function HomePage() {
             </article>
 
             <article className="story-card">
-              <span className="quote-mark"><BookOpen size={25} /></span>
+              
               <h3>2023 · Coaching Mission</h3>
               <p>
                 The society began coaching for students in classes

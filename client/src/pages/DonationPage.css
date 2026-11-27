@@ -230,3 +230,13 @@
     align-items: flex-start;
   }
 }
+
+/* Original payment QR on donation page */
+.donation-page-qr-image {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin: 0 auto;
+}

@@ -9,6 +9,7 @@ import {
   BookOpen,
 } from "lucide-react";
 import "./DonationPage.css";
+import donationQR from "../assets/donation-qr.jpeg.jpeg";
 
 export default function DonationPage() {
   return (
@@ -22,8 +23,8 @@ export default function DonationPage() {
         <Link to="/" className="donation-page-brand">
           <BookOpen size={27} />
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>EDUCATION &amp; SOCIAL WELFARE</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
       </header>
@@ -53,27 +54,19 @@ export default function DonationPage() {
           </div>
 
           <div className="donation-demo-qr">
-            <QrCode size={100} strokeWidth={1.5} />
-            <strong>DEMO QR</strong>
-            <span>Not a payment code</span>
-          </div>
+  <img
+    src={donationQR}
+    alt="Official donation payment QR code"
+    className="donation-page-qr-image"
+  />
+</div>
 
-          <div className="donation-demo-notice">
-            <Info size={21} />
-            <p>
-              <strong>Payments are not enabled yet.</strong>
-              <br />
-              This is a demonstration placeholder. Do not scan
-              it or transfer money using this image.
-            </p>
-          </div>
+         
 
           <div className="donation-trust-note">
             <ShieldCheck size={23} />
             <p>
-              Official payment details and transaction
-              verification will be provided after the society's
-              documentation and payment arrangements are finalised.
+              Official Verified payment 
             </p>
           </div>
         </div>
