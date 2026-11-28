@@ -1,0 +1,608 @@
+/* =========================================
+   PROJECT VOLUNTEERS PAGE
+========================================= */
+
+.volunteer-page {
+  background: #f5f8fc;
+  color: #17365d;
+  min-height: 100vh;
+  font-family: inherit;
+  overflow: hidden;
+}
+
+/* TOP NAVIGATION */
+
+.volunteer-topbar {
+  background: #ffffff;
+  padding: 16px 6%;
+  border-bottom: 1px solid #e6edf6;
+}
+
+.volunteer-home-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #1759a6;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  padding: 10px 18px;
+  border: 1px solid #d6e4f5;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.volunteer-home-button:hover {
+  background: #1759a6;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* HERO */
+
+.volunteer-hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 6%;
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(67, 145, 230, 0.3),
+      transparent 40%
+    ),
+    linear-gradient(135deg, #0c2c55, #1759a6, #0c2c55);
+  overflow: hidden;
+}
+
+.volunteer-hero::before,
+.volunteer-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.volunteer-hero::before {
+  width: 500px;
+  height: 500px;
+  right: -150px;
+  top: -150px;
+}
+
+.volunteer-hero::after {
+  width: 350px;
+  height: 350px;
+  left: -120px;
+  bottom: -160px;
+}
+
+.volunteer-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 24, 50, 0.2),
+    rgba(5, 24, 50, 0.08)
+  );
+}
+
+.volunteer-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 950px;
+}
+
+.volunteer-hero-icon {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+.volunteer-eyebrow {
+  display: block;
+  color: #c9e1ff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.volunteer-hero h1 {
+  font-size: clamp(40px, 6vw, 75px);
+  line-height: 1.1;
+  margin: 0 0 25px;
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.volunteer-hero h1 span {
+  color: #f5c85e;
+}
+
+.volunteer-hero h2 {
+  font-size: clamp(18px, 2.5vw, 27px);
+  color: #ffffff;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.volunteer-hero-quote {
+  color: #ffffff;
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.7;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.volunteer-hero-hindi {
+  color: #f3d98b;
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.volunteer-hero-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 27px;
+  background: #f5c85e;
+  color: #17365d;
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.volunteer-hero-cta:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
+
+.volunteer-section {
+  padding: 80px 7%;
+  max-width: 1500px;
+  margin: auto;
+}
+
+.volunteer-section-heading {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 45px;
+}
+
+.volunteer-section-label {
+  color: #1759a6;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.volunteer-section-heading h2 {
+  font-size: clamp(28px, 4vw, 43px);
+  color: #17365d;
+  margin: 15px 0;
+  line-height: 1.3;
+}
+
+.volunteer-section-heading > p {
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* INTRODUCTION */
+
+.volunteer-introduction {
+  padding-bottom: 45px;
+}
+
+.volunteer-intro-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 24px;
+  border: 1px solid #e4edf7;
+  box-shadow: 0 12px 35px rgba(23, 54, 93, 0.05);
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.volunteer-intro-icon {
+  min-width: 65px;
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf3ff;
+  color: #1759a6;
+  border-radius: 20px;
+}
+
+.volunteer-intro-card p {
+  font-size: 18px;
+  color: #44566e;
+  line-height: 1.9;
+  margin: 0;
+}
+
+.volunteer-welcome {
+  margin-top: 25px;
+  padding: 30px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #eaf3ff;
+  border-radius: 20px;
+  color: #1759a6;
+}
+
+.volunteer-welcome svg {
+  flex-shrink: 0;
+}
+
+.volunteer-welcome p {
+  margin: 0;
+  color: #28486c;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+/* ELIGIBILITY */
+
+.volunteer-eligibility {
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.volunteer-eligibility-card {
+  text-align: center;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 25px;
+  box-shadow: 0 12px 35px rgba(23, 54, 93, 0.05);
+  border: 1px solid #e4edf7;
+}
+
+.volunteer-eligibility-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1759a6;
+  background: #eaf3ff;
+}
+
+.volunteer-eligibility-card p {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #44566e;
+  font-size: 19px;
+  line-height: 1.9;
+}
+
+.volunteer-no-fee-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 22px;
+  margin-top: 25px;
+  background: #e8f7ef;
+  color: #18784b;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* CONTRIBUTION METHODS */
+
+.volunteer-contributions {
+  padding-top: 60px;
+}
+
+.volunteer-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.volunteer-method-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 35px;
+  border: 1px solid #e3edf8;
+  box-shadow: 0 10px 30px rgba(23, 54, 93, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.volunteer-method-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(23, 54, 93, 0.1);
+}
+
+.volunteer-method-number {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  color: #dbe9f8;
+  font-size: 45px;
+  font-weight: 900;
+}
+
+.volunteer-method-icon {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf3ff;
+  color: #1759a6;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.volunteer-method-card h3 {
+  font-size: 24px;
+  color: #17365d;
+  margin-bottom: 15px;
+}
+
+.volunteer-method-card p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #64748b;
+  margin: 0;
+}
+
+/* NO COMPULSION */
+
+.volunteer-compulsion {
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+
+.volunteer-compulsion-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 45px;
+  background: linear-gradient(135deg, #1759a6, #0c2c55);
+  border-radius: 25px;
+  color: #ffffff;
+}
+
+.volunteer-compulsion-icon {
+  width: 75px;
+  height: 75px;
+  min-width: 75px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.volunteer-compulsion-card .volunteer-section-label {
+  color: #f5c85e;
+}
+
+.volunteer-compulsion-card h2 {
+  font-size: 32px;
+  margin: 12px 0 20px;
+  color: #ffffff;
+}
+
+.volunteer-compulsion-card p {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #e0edff;
+  margin: 0;
+}
+
+/* OBJECTIVE */
+
+.volunteer-objective {
+  padding-top: 55px;
+  padding-bottom: 80px;
+}
+
+.volunteer-objective-card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 24px;
+  border-left: 6px solid #1759a6;
+  box-shadow: 0 12px 35px rgba(23, 54, 93, 0.05);
+}
+
+.volunteer-objective-card p {
+  color: #44566e;
+  font-size: 19px;
+  line-height: 2;
+  margin: 0;
+}
+
+/* CLOSING */
+
+.volunteer-closing {
+  padding: 85px 7%;
+  background: linear-gradient(135deg, #0c2c55, #1759a6);
+  text-align: center;
+}
+
+.volunteer-closing-inner {
+  max-width: 900px;
+  margin: auto;
+}
+
+.volunteer-closing-icon {
+  color: #f5c85e;
+  margin-bottom: 25px;
+}
+
+.volunteer-closing h2 {
+  color: #ffffff;
+  font-size: clamp(27px, 4vw, 40px);
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.volunteer-closing p {
+  color: #d8e8ff;
+  font-size: 18px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.volunteer-closing-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 28px;
+  background: #f5c85e;
+  color: #17365d;
+  text-decoration: none;
+  font-weight: 800;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.volunteer-closing-button:hover {
+  background: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* BACK TO TOP */
+
+.volunteer-back-to-top {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #1759a6;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(23, 54, 93, 0.2);
+  z-index: 99;
+  transition: 0.3s ease;
+}
+
+.volunteer-back-to-top:hover {
+  background: #0c2c55;
+  transform: translateY(-4px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .volunteer-hero {
+    padding: 65px 6%;
+    min-height: auto;
+  }
+
+  .volunteer-section {
+    padding: 55px 5%;
+  }
+
+  .volunteer-methods-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .volunteer-intro-card,
+  .volunteer-welcome,
+  .volunteer-compulsion-card {
+    flex-direction: column;
+  }
+
+  .volunteer-intro-card,
+  .volunteer-eligibility-card,
+  .volunteer-method-card,
+  .volunteer-objective-card,
+  .volunteer-compulsion-card {
+    padding: 28px;
+  }
+
+  .volunteer-hero-hindi {
+    line-height: 2;
+  }
+
+  .volunteer-compulsion-card h2 {
+    font-size: 27px;
+  }
+
+  .volunteer-closing {
+    padding: 65px 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .volunteer-topbar {
+    padding: 12px 4%;
+  }
+
+  .volunteer-hero h1 {
+    font-size: 40px;
+  }
+
+  .volunteer-hero h2 {
+    font-size: 19px;
+  }
+
+  .volunteer-hero-quote {
+    font-size: 17px;
+  }
+
+  .volunteer-hero-hindi {
+    font-size: 17px;
+  }
+
+  .volunteer-section-heading h2 {
+    font-size: 28px;
+  }
+
+  .volunteer-intro-card p,
+  .volunteer-welcome p,
+  .volunteer-eligibility-card p,
+  .volunteer-objective-card p {
+    font-size: 16px;
+  }
+
+  .volunteer-method-card h3 {
+    font-size: 21px;
+  }
+
+  .volunteer-no-fee-badge {
+    font-size: 13px;
+    padding: 12px 16px;
+  }
+
+  .volunteer-back-to-top {
+    bottom: 18px;
+    right: 18px;
+  }
+}

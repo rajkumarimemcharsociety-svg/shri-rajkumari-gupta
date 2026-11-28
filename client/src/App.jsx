@@ -36,6 +36,8 @@ import AdminEnquiries from "./admin/AdminEnquiries";
 import AdminReports from "./admin/AdminReports";
 import ReportsPage from "./ReportsPage";
 import PrivateDocuments from "./admin/PrivateDocuments";
+import OriginPhilosophyPage from "./pages/OriginPhilosophyPage";
+import ProjectVolunteersPage from "./pages/ProjectVolunteersPage";
 
 import "./App.css";
 
@@ -287,7 +289,7 @@ function HomePage() {
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [eventsOpen, setEventsOpen] = useState(false);
   const [activeHeroSlide, setActiveHeroSlide] = useState(0);
-  const [associatedMembersOpen, setAssociatedMembersOpen] = useState(false);
+  const [MembersandVolunteersOpen, setMembersandVolunteersOpen] = useState(false);
 
     const heroSlides = [
     {
@@ -361,7 +363,7 @@ function HomePage() {
   const closeMenu = () => {
   setMenuOpen(false);
   setAboutOpen(false);
-  setAssociatedMembersOpen(false);
+  setMembersandVolunteersOpen(false);
   setProjectsOpen(false);
   setEventsOpen(false);
 };
@@ -424,7 +426,7 @@ function HomePage() {
     Home
   </a>
 
-  {/* ABOUT US DROPDOWN */}
+    {/* ABOUT US DROPDOWN */}
   <div
     className={`projects-nav-item ${
       aboutOpen ? "projects-nav-open" : ""
@@ -436,7 +438,7 @@ function HomePage() {
       aria-expanded={aboutOpen}
       onClick={() => {
         setAboutOpen((open) => !open);
-        setAssociatedMembersOpen(false);
+        setMembersandVolunteersOpen(false);
         setProjectsOpen(false);
         setEventsOpen(false);
       }}
@@ -445,49 +447,49 @@ function HomePage() {
     </button>
 
     <div className="projects-dropdown">
-      <a href="#about" onClick={closeMenu}>
-        Origin of Society
-      </a>
+      <Link to="/origin-philosophy" onClick={closeMenu}>
+        Origin Philosophy and Values of Society
+      </Link>
 
       <a href="#mission-vision" onClick={closeMenu}>
-        Mission &amp; Vision
+        Memorandum &amp; Rules
       </a>
     </div>
   </div>
 
-  {/* ASSOCIATED MEMBERS DROPDOWN */}
+    {/* MEMBERS AND VOLUNTEERS DROPDOWN */}
   <div
     className={`projects-nav-item ${
-      associatedMembersOpen ? "projects-nav-open" : ""
+      MembersandVolunteersOpen ? "projects-nav-open" : ""
     }`}
   >
     <button
       type="button"
       className="projects-nav-trigger"
-      aria-expanded={associatedMembersOpen}
+      aria-expanded={MembersandVolunteersOpen}
       onClick={() => {
-        setAssociatedMembersOpen((open) => !open);
+        setMembersandVolunteersOpen((open) => !open);
         setAboutOpen(false);
         setProjectsOpen(false);
         setEventsOpen(false);
       }}
     >
-      Associated Members{" "}
+      Members and Volunteers{" "}
       <span className="projects-nav-chevron">▾</span>
     </button>
 
     <div className="projects-dropdown">
       <a href="#executive-committee" onClick={closeMenu}>
-        Executive Committee
+        Executive Members
       </a>
 
       <a href="#society-members" onClick={closeMenu}>
-        Society Members
+        Member List
       </a>
 
-      <a href="#office-bearers" onClick={closeMenu}>
-        Office Bearers
-      </a>
+      <Link to="/project-volunteers" onClick={closeMenu}>
+  Project Volunteers
+</Link>
     </div>
   </div>
 
@@ -504,7 +506,7 @@ function HomePage() {
       onClick={() => {
         setProjectsOpen((open) => !open);
         setAboutOpen(false);
-        setAssociatedMembersOpen(false);
+        setMembersandVolunteersOpen(false);
         setEventsOpen(false);
       }}
     >
@@ -533,7 +535,7 @@ function HomePage() {
       onClick={() => {
         setEventsOpen((open) => !open);
         setAboutOpen(false);
-        setAssociatedMembersOpen(false);
+        setMembersandVolunteersOpen(false);
         setProjectsOpen(false);
       }}
     >
@@ -1159,6 +1161,14 @@ export default function App() {
       <Route path="/gst-consultancy" element={<GSTConsultancyPage />} />
       <Route path="/samuhik-vivah" element={<SamuhikVivahPage />} />
       <Route path="/womens-skill-training" element={<WomensTrainingPage />} />
+      <Route
+  path="/origin-philosophy"
+  element={<OriginPhilosophyPage />}
+/>
+<Route
+  path="/project-volunteers"
+  element={<ProjectVolunteersPage />}
+/>
       <Route path="/blood-donation-camp" element={<BloodDonationPage />} />
       <Route path="/donate" element={<DonationPage />} />
       <Route path="/join-society" element={<JoinSocietyPage />} />
@@ -1170,6 +1180,7 @@ export default function App() {
 <Route
   path="/admin/private-documents"
   element={<PrivateDocuments />}
+  
 />
 
       <Route
