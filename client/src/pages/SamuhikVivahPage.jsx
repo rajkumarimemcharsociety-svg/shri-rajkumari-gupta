@@ -1,5 +1,6 @@
 
 import { useMemo, useState } from "react";
+
 import {
   ArrowLeft,
   ArrowRight,
@@ -86,8 +87,8 @@ export default function SamuhikVivahPage() {
             <HeartHandshake size={25} />
           </span>
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>Education & Social Welfare</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
 

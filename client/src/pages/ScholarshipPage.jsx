@@ -126,8 +126,8 @@ export default function ScholarshipPage() {
           </span>
 
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>EDUCATION &amp; SOCIAL WELFARE</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
 

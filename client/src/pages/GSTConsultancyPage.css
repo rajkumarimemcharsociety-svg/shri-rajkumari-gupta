@@ -944,3 +944,20 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* =========================================
+   LOGO
+   ========================================= */
+
+.scholarship-brand-logo {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.scholarship-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

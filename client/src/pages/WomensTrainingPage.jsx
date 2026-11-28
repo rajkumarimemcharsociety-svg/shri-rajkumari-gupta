@@ -1,5 +1,6 @@
 
 import { useEffect, useState } from "react";
+
 import {
   ArrowDown,
   ArrowLeft,
@@ -130,8 +131,8 @@ export default function WomensTrainingPage() {
         <Link to="/" className="scholarship-brand">
           <span className="scholarship-brand-icon"><BookOpen size={25} /></span>
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>EDUCATION &amp; SOCIAL WELFARE</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
 

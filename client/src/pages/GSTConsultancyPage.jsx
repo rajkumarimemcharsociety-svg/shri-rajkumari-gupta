@@ -12,6 +12,7 @@ import {
   Heart,
 } from "lucide-react";
 import { Link } from "react-router-dom";
+
 import "./GSTConsultancyPage.css";
 
 export default function GSTConsultancyPage() {
@@ -34,8 +35,8 @@ export default function GSTConsultancyPage() {
           </span>
 
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>EDUCATION &amp; SOCIAL WELFARE</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
 

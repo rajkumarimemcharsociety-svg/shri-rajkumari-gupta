@@ -250,6 +250,36 @@ function PublicDocuments() {
     </section>
   );
 }
+function SewingMachineIcon({ size = 24 }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 64 64"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      stroke="currentColor"
+      strokeWidth="3"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M12 48H54" />
+      <path d="M18 48V37H45V48" />
+      <path d="M18 37V20H34C42 20 45 26 45 32V37" />
+      <path d="M34 20V12H42V20" />
+      <path d="M42 12H49" />
+      <path d="M45 28H52V37H45" />
+      <path d="M24 37V30H36" />
+      <path d="M28 30V37" />
+      <path d="M36 30L36 44" />
+      <path d="M34 44H39" />
+      <circle cx="24" cy="44" r="3" />
+      <path d="M10 48V54H54V48" />
+      <path d="M48 37V44" />
+      <path d="M16 16H24" />
+    </svg>
+  );
+}
 
 function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -257,6 +287,7 @@ function HomePage() {
   const [projectsOpen, setProjectsOpen] = useState(false);
   const [eventsOpen, setEventsOpen] = useState(false);
   const [activeHeroSlide, setActiveHeroSlide] = useState(0);
+  const [associatedMembersOpen, setAssociatedMembersOpen] = useState(false);
 
     const heroSlides = [
     {
@@ -396,10 +427,36 @@ function HomePage() {
               About us <span className="projects-nav-chevron">▾</span>
             </button>
             <div className="projects-dropdown">
-              <a href="#about" onClick={closeMenu}>About society</a>
-              <a href="#about" onClick={closeMenu}>Executive Committee</a>
-              <a href="#about" onClick={closeMenu}>Members</a>
+              <a href="#about" onClick={closeMenu}>Origin of Society</a>
+              
+              <a href="#mission-vision" onClick={closeMenu}>Mission &amp; Vision</a>
             </div>
+            <div className={`projects-nav-item ${associatedMembersOpen ? "projects-nav-open" : ""}`}>
+  <button
+    type="button"
+    className="projects-nav-trigger"
+    aria-expanded={associatedMembersOpen}
+    onClick={() => setAssociatedMembersOpen((open) => !open)}
+  >
+    Associated Members <span className="projects-nav-chevron">▾</span>
+  </button>
+
+  <div className="projects-dropdown">
+    <a href="#executive-committee" onClick={closeMenu}>
+      Executive Committee
+    </a>
+
+    <a href="#society-members" onClick={closeMenu}>
+      Society Members
+    </a>
+
+    <a href="#office-bearers" onClick={closeMenu}>
+      Office Bearers
+    </a>
+  </div>
+</div>
+            
+            
           </div>
 
           <div className={`projects-nav-item ${projectsOpen ? "projects-nav-open" : ""}`}>
@@ -829,9 +886,12 @@ function HomePage() {
 
             <div className="impact-item">
               <span><Scissors /></span>
+              <span><SewingMachineIcon size={40} /></span>
               <strong>Since 2019</strong>
               <small>Women's skill training</small>
             </div>
+
+            
 
             <div className="impact-item">
               <span><BookOpen /></span>
@@ -956,10 +1016,7 @@ function HomePage() {
     className="brand-logo"
   />
 
-  <span className="brand-name">
-    <strong>SHRI RAJKUMARI GUPTA</strong>
-    <small>EDUCATION &amp; SOCIAL WELFARE</small>
-  </span>
+ 
 </a>
 
             <p>

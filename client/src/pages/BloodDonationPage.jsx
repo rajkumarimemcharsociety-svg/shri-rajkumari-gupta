@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import logo from "../assets/logo.png";
 import {
   ArrowLeft,
   ArrowRight,
@@ -47,10 +48,11 @@ export default function BloodDonationPage() {
         </Link>
 
         <Link to="/" className="blood-brand">
+        
           <HeartHandshake size={29} />
           <span>
-            <strong>SHRI RAJKUMARI GUPTA</strong>
-            <small>EDUCATION &amp; SOCIAL WELFARE</small>
+            <strong>SMT. RAJKUMARI GUPTA</strong>
+            <small>Memorial  Charitable Society</small>
           </span>
         </Link>
       </header>
