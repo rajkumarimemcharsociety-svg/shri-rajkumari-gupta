@@ -359,11 +359,12 @@ function HomePage() {
   }, []);
 
   const closeMenu = () => {
-    setMenuOpen(false);
-    setAboutOpen(false);
-    setProjectsOpen(false);
-    setEventsOpen(false);
-  };
+  setMenuOpen(false);
+  setAboutOpen(false);
+  setAssociatedMembersOpen(false);
+  setProjectsOpen(false);
+  setEventsOpen(false);
+};
 
   return (
     <div className="ngo-site" id="home">
@@ -416,76 +417,152 @@ function HomePage() {
         </button>
 
         <nav
-          className={`nav-menu ${menuOpen ? "nav-menu-open" : ""}`}
-          aria-label="Main navigation"
-        >
-          <a href="#home" onClick={closeMenu}>Home</a>
+  className={`nav-menu ${menuOpen ? "nav-menu-open" : ""}`}
+  aria-label="Main navigation"
+>
+  <a href="#home" onClick={closeMenu}>
+    Home
+  </a>
 
-          <div className={`projects-nav-item ${aboutOpen ? "projects-nav-open" : ""}`}>
-            <button type="button" className="projects-nav-trigger" aria-expanded={aboutOpen}
-              onClick={() => setAboutOpen((open) => !open)}>
-              About us <span className="projects-nav-chevron">▾</span>
-            </button>
-            <div className="projects-dropdown">
-              <a href="#about" onClick={closeMenu}>Origin of Society</a>
-              
-              <a href="#mission-vision" onClick={closeMenu}>Mission &amp; Vision</a>
-            </div>
-            <div className={`projects-nav-item ${associatedMembersOpen ? "projects-nav-open" : ""}`}>
-  <button
-    type="button"
-    className="projects-nav-trigger"
-    aria-expanded={associatedMembersOpen}
-    onClick={() => setAssociatedMembersOpen((open) => !open)}
+  {/* ABOUT US DROPDOWN */}
+  <div
+    className={`projects-nav-item ${
+      aboutOpen ? "projects-nav-open" : ""
+    }`}
   >
-    Associated Members <span className="projects-nav-chevron">▾</span>
-  </button>
+    <button
+      type="button"
+      className="projects-nav-trigger"
+      aria-expanded={aboutOpen}
+      onClick={() => {
+        setAboutOpen((open) => !open);
+        setAssociatedMembersOpen(false);
+        setProjectsOpen(false);
+        setEventsOpen(false);
+      }}
+    >
+      About us <span className="projects-nav-chevron">▾</span>
+    </button>
 
-  <div className="projects-dropdown">
-    <a href="#executive-committee" onClick={closeMenu}>
-      Executive Committee
-    </a>
+    <div className="projects-dropdown">
+      <a href="#about" onClick={closeMenu}>
+        Origin of Society
+      </a>
 
-    <a href="#society-members" onClick={closeMenu}>
-      Society Members
-    </a>
-
-    <a href="#office-bearers" onClick={closeMenu}>
-      Office Bearers
-    </a>
+      <a href="#mission-vision" onClick={closeMenu}>
+        Mission &amp; Vision
+      </a>
+    </div>
   </div>
-</div>
-            
-            
-          </div>
 
-          <div className={`projects-nav-item ${projectsOpen ? "projects-nav-open" : ""}`}>
-            <button type="button" className="projects-nav-trigger" aria-expanded={projectsOpen}
-              onClick={() => setProjectsOpen((open) => !open)}>
-              Projects <span className="projects-nav-chevron">▾</span>
-            </button>
-            <div className="projects-dropdown">
-              {works.map((work) => (
-                <Link key={work.link} to={work.link} onClick={closeMenu}>{work.title}</Link>
-              ))}
-            </div>
-          </div>
+  {/* ASSOCIATED MEMBERS DROPDOWN */}
+  <div
+    className={`projects-nav-item ${
+      associatedMembersOpen ? "projects-nav-open" : ""
+    }`}
+  >
+    <button
+      type="button"
+      className="projects-nav-trigger"
+      aria-expanded={associatedMembersOpen}
+      onClick={() => {
+        setAssociatedMembersOpen((open) => !open);
+        setAboutOpen(false);
+        setProjectsOpen(false);
+        setEventsOpen(false);
+      }}
+    >
+      Associated Members{" "}
+      <span className="projects-nav-chevron">▾</span>
+    </button>
 
-          <div className={`projects-nav-item ${eventsOpen ? "projects-nav-open" : ""}`}>
-            <button type="button" className="projects-nav-trigger" aria-expanded={eventsOpen}
-              onClick={() => setEventsOpen((open) => !open)}>
-              News &amp; Events <span className="projects-nav-chevron">▾</span>
-            </button>
-            <div className="projects-dropdown">
-              <a href="#news" onClick={closeMenu}>Upcoming Events</a>
-              <a href="#gallery" onClick={closeMenu}>Previous Events</a>
-            </div>
-          </div>
+    <div className="projects-dropdown">
+      <a href="#executive-committee" onClick={closeMenu}>
+        Executive Committee
+      </a>
 
-          <a href="#gallery" onClick={closeMenu}>Gallery</a>
-          <a href="#donation" onClick={closeMenu}>Donation</a>
-          <a href="#contact" onClick={closeMenu}>Contact</a>
-        </nav>
+      <a href="#society-members" onClick={closeMenu}>
+        Society Members
+      </a>
+
+      <a href="#office-bearers" onClick={closeMenu}>
+        Office Bearers
+      </a>
+    </div>
+  </div>
+
+  {/* PROJECTS DROPDOWN */}
+  <div
+    className={`projects-nav-item ${
+      projectsOpen ? "projects-nav-open" : ""
+    }`}
+  >
+    <button
+      type="button"
+      className="projects-nav-trigger"
+      aria-expanded={projectsOpen}
+      onClick={() => {
+        setProjectsOpen((open) => !open);
+        setAboutOpen(false);
+        setAssociatedMembersOpen(false);
+        setEventsOpen(false);
+      }}
+    >
+      Projects <span className="projects-nav-chevron">▾</span>
+    </button>
+
+    <div className="projects-dropdown">
+      {works.map((work) => (
+        <Link key={work.link} to={work.link} onClick={closeMenu}>
+          {work.title}
+        </Link>
+      ))}
+    </div>
+  </div>
+
+  {/* NEWS & EVENTS DROPDOWN */}
+  <div
+    className={`projects-nav-item ${
+      eventsOpen ? "projects-nav-open" : ""
+    }`}
+  >
+    <button
+      type="button"
+      className="projects-nav-trigger"
+      aria-expanded={eventsOpen}
+      onClick={() => {
+        setEventsOpen((open) => !open);
+        setAboutOpen(false);
+        setAssociatedMembersOpen(false);
+        setProjectsOpen(false);
+      }}
+    >
+      News &amp; Events <span className="projects-nav-chevron">▾</span>
+    </button>
+
+    <div className="projects-dropdown">
+      <a href="#news" onClick={closeMenu}>
+        Upcoming Events
+      </a>
+
+      <a href="#gallery" onClick={closeMenu}>
+        Previous Events
+      </a>
+    </div>
+  </div>
+
+  <a href="#gallery" onClick={closeMenu}>
+    Gallery
+  </a>
+
+  <a href="#donation" onClick={closeMenu}>
+    Donation
+  </a>
+
+  <a href="#contact" onClick={closeMenu}>
+    Contact
+  </a>
+</nav>
       </header>
 
       <main>
