@@ -38,7 +38,9 @@ import ReportsPage from "./ReportsPage";
 import PrivateDocuments from "./admin/PrivateDocuments";
 import OriginPhilosophyPage from "./pages/OriginPhilosophyPage";
 import ProjectVolunteersPage from "./pages/ProjectVolunteersPage";
-
+import MemberListPage from "./pages/MemberListPage";
+import ExecutiveMembersPage from "./pages/ExecutiveMembersPage";
+import previousEventsNews from "./assets/previous-events-news.jpeg";
 import "./App.css";
 
 const works = [
@@ -290,6 +292,7 @@ function HomePage() {
   const [eventsOpen, setEventsOpen] = useState(false);
   const [activeHeroSlide, setActiveHeroSlide] = useState(0);
   const [MembersandVolunteersOpen, setMembersandVolunteersOpen] = useState(false);
+  const [previousEventsPopup, setPreviousEventsPopup] = useState(false);
 
     const heroSlides = [
     {
@@ -479,13 +482,13 @@ function HomePage() {
     </button>
 
     <div className="projects-dropdown">
-      <a href="#executive-committee" onClick={closeMenu}>
-        Executive Members
-      </a>
+      <Link to="/executive-members" onClick={closeMenu}>
+  Executive Members
+</Link>
 
-      <a href="#society-members" onClick={closeMenu}>
-        Member List
-      </a>
+      <Link to="/member-list" onClick={closeMenu}>
+  Member List
+</Link>
 
       <Link to="/project-volunteers" onClick={closeMenu}>
   Project Volunteers
@@ -547,9 +550,16 @@ function HomePage() {
         Upcoming Events
       </a>
 
-      <a href="#gallery" onClick={closeMenu}>
-        Previous Events
-      </a>
+      <button
+  type="button"
+  className="previous-events-popup-trigger"
+  onClick={() => {
+    setPreviousEventsPopup(true);
+    closeMenu();
+  }}
+>
+  Previous Events
+</button>
     </div>
   </div>
 
@@ -1083,6 +1093,43 @@ function HomePage() {
           </small>
         </section>
       </main>
+            
+
+      {/* PREVIOUS EVENTS NEWSPAPER POPUP */}
+      {previousEventsPopup && (
+        <div
+          className="previous-events-modal-overlay"
+          onClick={() => setPreviousEventsPopup(false)}
+        >
+          <div
+            className="previous-events-modal"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="previous-events-modal-close"
+              onClick={() => setPreviousEventsPopup(false)}
+              aria-label="Close previous events popup"
+            >
+              <X size={28} />
+            </button>
+
+            <div className="previous-events-modal-heading">
+              <h2>Previous Events</h2>
+              <p>SHRI RAJKUMARI GUPTA MEMORIAL CHARITABLE SOCIETY</p>
+            </div>
+
+            <div className="previous-events-image-container">
+              <img
+                src={previousEventsNews}
+                alt="Newspaper coverage of a Samuhik Vivah event organized by the society"
+              />
+            </div>
+          </div>
+        </div>
+      )}
+
+      
 
       {/* FOOTER */}
       <footer className="site-footer" id="footer-contact">
@@ -1162,13 +1209,10 @@ export default function App() {
       <Route path="/samuhik-vivah" element={<SamuhikVivahPage />} />
       <Route path="/womens-skill-training" element={<WomensTrainingPage />} />
       <Route
-  path="/origin-philosophy"
-  element={<OriginPhilosophyPage />}
-/>
-<Route
-  path="/project-volunteers"
-  element={<ProjectVolunteersPage />}
-/>
+  path="/origin-philosophy"element={<OriginPhilosophyPage />}/>
+<Route path="/project-volunteers" element={<ProjectVolunteersPage />}/>
+<Route path="/member-list"element={<MemberListPage />}/>
+<Route path="/executive-members"element={<ExecutiveMembersPage />}/>
       <Route path="/blood-donation-camp" element={<BloodDonationPage />} />
       <Route path="/donate" element={<DonationPage />} />
       <Route path="/join-society" element={<JoinSocietyPage />} />

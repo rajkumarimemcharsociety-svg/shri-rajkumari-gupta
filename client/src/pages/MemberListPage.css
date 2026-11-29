@@ -1,0 +1,237 @@
+/* ======================================
+   MEMBER LIST PAGE
+====================================== */
+
+.member-list-page {
+  min-height: 100vh;
+  background: #f3f7fc;
+  color: #17365d;
+}
+
+/* HEADER */
+
+.member-list-header {
+  background: #ffffff;
+  padding: 18px 5%;
+  border-bottom: 1px solid #e2eaf4;
+}
+
+.member-list-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #1759a6;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 11px 18px;
+  border-radius: 50px;
+  border: 1px solid #dce7f5;
+  transition: 0.3s ease;
+}
+
+.member-list-home:hover {
+  background: #1759a6;
+  color: #ffffff;
+}
+
+/* PAGE TITLE */
+
+.member-list-heading {
+  text-align: center;
+  padding: 55px 20px 45px;
+  background: linear-gradient(135deg, #0c2c55, #1759a6);
+  color: #ffffff;
+}
+
+.member-list-heading-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+.member-list-eyebrow {
+  color: #c9e1ff;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.member-list-heading h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  margin: 16px 0;
+  color: #ffffff;
+}
+
+.member-list-heading p {
+  font-size: 17px;
+  color: #e1edff;
+  line-height: 1.8;
+}
+
+.member-list-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 14px 24px;
+  background: #f5c85e;
+  color: #17365d;
+  font-weight: 800;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.member-list-download:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* VIEWER SECTION */
+
+.member-list-viewer-section {
+  max-width: 1500px;
+  margin: auto;
+  padding: 40px 5% 60px;
+}
+
+.member-list-viewer-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+  color: #1759a6;
+}
+
+.member-list-viewer-title h2 {
+  font-size: 25px;
+  color: #17365d;
+  margin: 0;
+}
+
+.member-list-viewer {
+  width: 100%;
+  height: 78vh;
+  min-height: 600px;
+  background: #ffffff;
+  border: 1px solid #dce7f5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(23, 54, 93, 0.08);
+}
+
+.member-list-viewer iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.member-list-viewer-note {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+
+.member-list-mobile-fallback {
+  margin-top: 25px;
+  background: #ffffff;
+  border: 1px solid #dce7f5;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.member-list-mobile-fallback p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.member-list-mobile-fallback a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border-radius: 50px;
+  background: #1759a6;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.member-list-mobile-fallback a:hover {
+  background: #0c2c55;
+}
+
+/* FOOTER */
+
+.member-list-footer {
+  padding: 35px 5%;
+  text-align: center;
+  background: #ffffff;
+  border-top: 1px solid #e2eaf4;
+}
+
+.member-list-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #1759a6;
+  font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .member-list-heading {
+    padding: 40px 20px;
+  }
+
+  .member-list-viewer-section {
+    padding: 25px 3% 45px;
+  }
+
+  .member-list-viewer {
+    height: 75vh;
+    min-height: 450px;
+    border-radius: 10px;
+  }
+
+  .member-list-viewer-title h2 {
+    font-size: 21px;
+  }
+
+  .member-list-viewer-note {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .member-list-heading h1 {
+    font-size: 32px;
+  }
+
+  .member-list-heading p {
+    font-size: 15px;
+  }
+
+  .member-list-viewer {
+    height: 70vh;
+    min-height: 400px;
+  }
+
+  .member-list-download {
+    width: 100%;
+    max-width: 280px;
+  }
+}
