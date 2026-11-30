@@ -961,3 +961,202 @@
   align-items: center;
   gap: 12px;
 }
+
+/* =========================================================
+   GST & OTHER LAWS - ADDITIONAL CONTENT SECTIONS
+   ========================================================= */
+
+.gst-whatsapp-section {
+  padding: 80px 25px;
+  background: #ffffff;
+}
+
+.gst-whatsapp-inner {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+.gst-whatsapp-icon {
+  width: 85px;
+  height: 85px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8f1fa;
+  color: #1d5487;
+}
+
+.gst-whatsapp-content h2 {
+  color: #173d65;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.4;
+  margin: 15px 0 25px;
+}
+
+.gst-whatsapp-content p {
+  color: #526b83;
+  font-size: 17px;
+  line-height: 1.95;
+  margin-bottom: 20px;
+}
+
+.gst-whatsapp-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px;
+  background: #e8f1fa;
+  border: 1px solid #d7e5f3;
+  border-radius: 20px;
+  margin-top: 30px;
+  color: #1d5487;
+}
+
+.gst-whatsapp-highlight > svg {
+  flex-shrink: 0;
+}
+
+.gst-whatsapp-highlight div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gst-whatsapp-highlight strong {
+  color: #173d65;
+  font-size: 18px;
+}
+
+.gst-whatsapp-highlight span {
+  color: #526b83;
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+/* DEPARTMENTAL OFFICERS */
+
+.gst-officers-section {
+  padding: 85px 25px;
+  background: #f4f8fc;
+}
+
+.gst-officers-inner {
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.gst-officers-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #1d5487;
+  border: 1px solid #dce6f0;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.gst-officers-inner h2 {
+  color: #173d65;
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.4;
+  margin: 15px 0 25px;
+}
+
+.gst-officers-inner p {
+  color: #526b83;
+  font-size: 17px;
+  line-height: 1.95;
+  margin-bottom: 20px;
+}
+
+/* FREE CONSULTATION HIGHLIGHT */
+
+.gst-free-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 25px;
+  background: #e8f1fa;
+  border: 1px solid #d7e5f3;
+  border-radius: 20px;
+  margin-top: 30px;
+  color: #1d5487;
+}
+
+.gst-free-highlight > svg {
+  flex-shrink: 0;
+}
+
+.gst-free-highlight span {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gst-free-highlight strong {
+  color: #173d65;
+  font-size: 18px;
+}
+
+.gst-free-highlight small {
+  color: #526b83;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .gst-whatsapp-section,
+  .gst-officers-section {
+    padding: 55px 20px;
+  }
+
+  .gst-whatsapp-inner {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .gst-whatsapp-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 20px;
+  }
+
+  .gst-whatsapp-content h2,
+  .gst-officers-inner h2 {
+    font-size: 28px;
+  }
+
+  .gst-whatsapp-content p,
+  .gst-officers-inner p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .gst-whatsapp-highlight,
+  .gst-free-highlight {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .gst-whatsapp-highlight strong,
+  .gst-free-highlight strong {
+    font-size: 16px;
+  }
+
+  .gst-whatsapp-highlight span,
+  .gst-free-highlight small {
+    font-size: 14px;
+  }
+}

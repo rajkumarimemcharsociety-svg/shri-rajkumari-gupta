@@ -1,4 +1,3 @@
-
 import {
   ArrowDown,
   ArrowLeft,
@@ -10,15 +9,16 @@ import {
   Lightbulb,
   Scale,
   Heart,
+  GraduationCap,
+  HandHeart,
 } from "lucide-react";
 import { Link } from "react-router-dom";
-
 import "./GSTConsultancyPage.css";
 
 export default function GSTConsultancyPage() {
   return (
     <main className="gst-page">
-      {/* Top information strip */}
+      {/* TOP INFORMATION STRIP */}
       <div className="gst-topline">
         <span>Knowledge</span>
         <span className="gst-topline-dot">•</span>
@@ -27,16 +27,16 @@ export default function GSTConsultancyPage() {
         <span>Shared learning since 2017</span>
       </div>
 
-      {/* Page navigation */}
+      {/* NAVIGATION */}
       <header className="gst-nav">
         <Link to="/" className="gst-brand">
           <span className="gst-brand-icon">
-            <BookOpen size={25} />
+            <Scale size={25} />
           </span>
 
           <span>
             <strong>SMT. RAJKUMARI GUPTA</strong>
-            <small>Memorial  Charitable Society</small>
+            <small>Memorial Charitable Society</small>
           </span>
         </Link>
 
@@ -44,15 +44,17 @@ export default function GSTConsultancyPage() {
           <Link to="/">Home</Link>
           <a href="#gst-about">About</a>
           <a href="#gst-learning">Learning</a>
+          <a href="#gst-free">Free Consultation</a>
           <a href="#gst-purpose">Our Purpose</a>
         </nav>
 
         <Link to="/" className="gst-nav-cta">
-          Back to Home <ArrowLeft size={15} />
+          <ArrowLeft size={15} />
+          Back to Home
         </Link>
       </header>
 
-      {/* Hero */}
+      {/* HERO */}
       <section className="gst-hero">
         <div className="gst-decoration gst-decoration-one" />
         <div className="gst-decoration gst-decoration-two" />
@@ -108,7 +110,7 @@ export default function GSTConsultancyPage() {
         </a>
       </section>
 
-      {/* About the initiative */}
+      {/* INTRODUCTION */}
       <section id="gst-about" className="gst-intro">
         <div className="gst-intro-heading">
           <span className="gst-eyebrow">
@@ -124,21 +126,29 @@ export default function GSTConsultancyPage() {
 
         <div className="gst-intro-copy">
           <p>
-            The introduction of GST in 2017 brought a substantial
-            change in India's indirect tax system. Shri Arun Kumar
-            Gupta, Founder Member of the Society and a retired
-            Superintendent from the Customs and CGST Department,
-            brought his departmental experience to an initiative
-            aimed at helping business groups understand GST and
-            other laws.
+            The introduction of Goods and Services Tax (GST) in
+            2017 brought a substantial change in India's indirect
+            tax system. With the introduction of a new tax framework,
+            taxpayers, business groups and professionals had to
+            familiarise themselves with its provisions, procedures
+            and practical requirements.
           </p>
 
           <p>
-            Under the umbrella of Rajkumari Gupta Memorial
-            Charitable Society, the initiative began offering
-            free consultation and creating a platform where
-            questions, practical difficulties and experiences
-            could be discussed openly.
+            Shri Arun Kumar Gupta, Founder Member of the Society,
+            is a retired Superintendent from the Customs and CGST
+            Department. Drawing upon his departmental experience,
+            the Society decided to help business groups and
+            interested citizens by providing free consultation
+            on GST and other laws under the umbrella of
+            Rajkumari Gupta Memorial Charitable Society.
+          </p>
+
+          <p>
+            The initiative was founded on the belief that knowledge
+            of laws and compliance requirements should be shared
+            and that practical difficulties can be better understood
+            when people have an opportunity to discuss them openly.
           </p>
 
           <div className="gst-principles">
@@ -178,7 +188,7 @@ export default function GSTConsultancyPage() {
         </div>
       </section>
 
-      {/* How it began */}
+      {/* HOW THE INITIATIVE BEGAN */}
       <section className="gst-story-section">
         <div className="gst-story-inner">
           <div className="gst-story-icon">
@@ -193,26 +203,78 @@ export default function GSTConsultancyPage() {
             <h2>How the initiative began.</h2>
 
             <p>
-              With the changing indirect tax framework in 2017,
-              taxpayers, Chartered Accountants and departmental
-              officers began facing questions about interpretation
-              of provisions, compliance procedures and their
-              application to everyday transactions.
+              The introduction of GST in 2017 brought a substantial
+              change in India's indirect tax system. During this
+              period, questions concerning the interpretation of
+              provisions, compliance procedures and their
+              application to everyday transactions became common.
             </p>
 
             <p>
-              A WhatsApp group was established in 2017, managed
-              by CA Sachin Goel, bringing together willing
-              taxpayers, Chartered Accountants and departmental
-              officers. Along with group discussions, the
-              platform created a space for mutual assistance
-              and exchange of practical knowledge.
+              Recognising the need for a place where these questions
+              could be discussed, the Society initiated a programme
+              of group discussions and free consultation on GST
+              and other laws.
+            </p>
+
+            <p>
+              The initiative sought to provide a space where doubts
+              could be raised, experiences exchanged and practical
+              difficulties considered collectively, helping
+              participants approach their compliance responsibilities
+              with greater clarity.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Learning through discussion */}
+      {/* WHATSAPP GROUP */}
+      <section className="gst-whatsapp-section">
+        <div className="gst-whatsapp-inner">
+          <div className="gst-whatsapp-icon">
+            <MessageCircle size={35} />
+          </div>
+
+          <div className="gst-whatsapp-content">
+            <span className="gst-eyebrow">
+              A CONNECTED LEARNING COMMUNITY
+            </span>
+
+            <h2>The WhatsApp discussion group.</h2>
+
+            <p>
+              Apart from conducting group discussions in meetings,
+              a WhatsApp group was established in 2017. The group
+              is managed by CA Sachin Goel and was initiated with
+              willing taxpayers, Chartered Accountants and
+              departmental officers.
+            </p>
+
+            <p>
+              The group provides a forum where participants can
+              raise questions, exchange their understanding and
+              discuss issues relating to GST and other laws.
+              By bringing together people with different
+              experiences, the initiative encourages mutual
+              assistance and collective learning.
+            </p>
+
+            <div className="gst-whatsapp-highlight">
+              <MessageCircle size={22} />
+
+              <div>
+                <strong>Established in 2017</strong>
+                <span>
+                  A platform for discussion, questions and
+                  practical knowledge-sharing.
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* LEARNING THROUGH DISCUSSION */}
       <section id="gst-learning" className="gst-learning-section">
         <div className="gst-learning-heading">
           <span className="gst-eyebrow">
@@ -226,10 +288,12 @@ export default function GSTConsultancyPage() {
           </h2>
 
           <p>
-            A question raised by one member can help others
-            facing similar situations. Through discussion,
-            experience and different perspectives, learning
-            becomes useful to the wider community.
+            The group provides a platform for discussing GST
+            and other laws through an exchange of professional
+            knowledge and practical experience. A question raised
+            by one member can help others facing similar issues,
+            allowing the benefit of each discussion to extend
+            beyond the person seeking guidance.
           </p>
         </div>
 
@@ -244,7 +308,9 @@ export default function GSTConsultancyPage() {
             <p>
               A platform where doubts can be raised, experiences
               exchanged and practical difficulties considered
-              collectively.
+              collectively. Participants can discuss the
+              interpretation of provisions and their practical
+              application.
             </p>
           </article>
 
@@ -256,9 +322,11 @@ export default function GSTConsultancyPage() {
             <h3>Shared expertise</h3>
 
             <p>
-              Taxpayers, practising professionals and departmental
-              officers bring their knowledge and perspectives
-              to discussions.
+              Taxpayers, Chartered Accountants, practising
+              professionals and departmental officers bring
+              their knowledge and perspectives to discussions.
+              Their association encourages mutual understanding
+              and learning.
             </p>
           </article>
 
@@ -271,15 +339,48 @@ export default function GSTConsultancyPage() {
 
             <p>
               The objective is to encourage a better understanding
-              of laws, provisions and compliance responsibilities
-              through mutual learning.
+              of laws, provisions, compliance procedures and
+              responsibilities through practical discussion
+              and mutual learning.
             </p>
           </article>
         </div>
       </section>
 
-      {/* Free consultation */}
-      <section className="gst-free-section">
+      {/* DEPARTMENTAL PARTICIPATION */}
+      <section className="gst-officers-section">
+        <div className="gst-officers-inner">
+          <div className="gst-officers-icon">
+            <Scale size={32} />
+          </div>
+
+          <span className="gst-eyebrow">
+            DIFFERENT PERSPECTIVES, SHARED UNDERSTANDING
+          </span>
+
+          <h2>Participation of departmental officers.</h2>
+
+          <p>
+            Departmental officers are also connected to the group.
+            Their association brings departmental perspectives
+            to discussions alongside the experience of practising
+            professionals and taxpayers.
+          </p>
+
+          <p>
+            This exchange encourages a better understanding
+            of the issues encountered by taxpayers, professionals
+            and officers in the application of the law.
+            The spirit of the group is one of shared learning,
+            where members can seek clarification, contribute
+            their understanding and learn from the experience
+            of others.
+          </p>
+        </div>
+      </section>
+
+      {/* FREE CONSULTATION */}
+      <section id="gst-free" className="gst-free-section">
         <div className="gst-free-icon">
           <CheckCircle2 size={35} />
         </div>
@@ -301,14 +402,27 @@ export default function GSTConsultancyPage() {
           <p>
             For someone facing uncertainty about a tax provision
             or compliance requirement, an opportunity to ask
-            a question and discuss it can be valuable.
-            Professional knowledge is shared as voluntary
-            service, with the aim of helping those who seek clarity.
+            a question and discuss the issue can be valuable.
+            Through this initiative, professional knowledge
+            is shared as a voluntary service, with the aim
+            of helping those who seek clarity.
           </p>
+
+          <div className="gst-free-highlight">
+            <HandHeart size={26} />
+
+            <span>
+              <strong>Consultation is free of charge.</strong>
+              <small>
+                This initiative is intended for any willing
+                or interested citizen of India.
+              </small>
+            </span>
+          </div>
         </div>
       </section>
 
-      {/* Continuing purpose */}
+      {/* OUR CONTINUING PURPOSE */}
       <section id="gst-purpose" className="gst-purpose-section">
         <div className="gst-purpose-icon">
           <Heart size={25} />
@@ -328,9 +442,19 @@ export default function GSTConsultancyPage() {
           Since its establishment in 2017, Rajkumari GST &amp;
           Other Laws has continued with the belief that knowledge
           becomes more useful when it is shared. Under the umbrella
-          of Rajkumari Gupta Memorial Charitable Society, the group
-          remains committed to free consultation, informed
-          discussion and mutual learning in GST and other laws.
+          of Rajkumari Gupta Memorial Charitable Society,
+          the group remains committed to free consultation,
+          informed discussion and mutual learning in GST
+          and other laws.
+        </p>
+
+        <p>
+          Its purpose is to bring people together so that
+          questions can be discussed, experience exchanged
+          and practical difficulties considered collectively.
+          The emphasis remains on helping members understand
+          the law and approach their compliance responsibilities
+          with greater clarity.
         </p>
 
         <p className="gst-purpose-highlight">
