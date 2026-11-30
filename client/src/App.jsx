@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { Routes, Route, Link } from "react-router-dom";
 import logo from "./assets/logo.png";
+import rajkumariGuptaPhoto from "./assets/SAVE_20261106_124712.jpg";
 import {
   ArrowRight,
   BookOpen,
@@ -41,6 +42,7 @@ import ProjectVolunteersPage from "./pages/ProjectVolunteersPage";
 import MemberListPage from "./pages/MemberListPage";
 import ExecutiveMembersPage from "./pages/ExecutiveMembersPage";
 import previousEventsNews from "./assets/previous-events-news.jpeg";
+import CivicResponsibilityPage from "./pages/CivicResponsibilityPage";
 import "./App.css";
 
 const works = [
@@ -84,6 +86,14 @@ const works = [
     link: "/gst-consultancy",
     linkText: "Explore GST Consultancy",
   },
+  {
+  title: "Civic Responsibility",
+  description:
+    "Promoting civic awareness, personal responsibility, social values and responsible citizenship.",
+  icon: ShieldCheck,
+  link: "/civic-responsibility",
+  linkText: "Learn more",
+},
 ];
 
 // These paths must match the actual files inside client/public/documents/
@@ -659,15 +669,11 @@ function HomePage() {
               }}
             >
               <img
-                src="/images/scholarship/S (3).jpeg"
-                alt="A classroom activity supported by the society"
-                loading="lazy"
-              />
-
-              <span className="photo-label">
-                <Heart size={16} /> A legacy of care
-              </span>
-            </div>
+  src={rajkumariGuptaPhoto}
+  alt="Smt. Rajkumari Gupta" 
+  className="story-image" 
+/>
+ </div>
 
             <div
               className="about-copy"
@@ -1210,6 +1216,7 @@ export default function App() {
       <Route path="/womens-skill-training" element={<WomensTrainingPage />} />
       <Route
   path="/origin-philosophy"element={<OriginPhilosophyPage />}/>
+  <Route path="/civic-responsibility"element={<CivicResponsibilityPage />}/>
 <Route path="/project-volunteers" element={<ProjectVolunteersPage />}/>
 <Route path="/member-list"element={<MemberListPage />}/>
 <Route path="/executive-members"element={<ExecutiveMembersPage />}/>
