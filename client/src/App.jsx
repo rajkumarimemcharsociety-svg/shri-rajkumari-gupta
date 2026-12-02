@@ -30,6 +30,7 @@ import BloodDonationPage from "./pages/BloodDonationPage";
 import EnquiryForm from "./components/EnquiryForm";
 import JoinSocietyPage from "./pages/JoinSocietyPage";
 import DonationSection from "./components/DonationSection";
+import MemorandumRulesPage from "./pages/MemorandumRulesPage";
 import DonationPage from "./pages/DonationPage";
 import AdminLogin from "./admin/AdminLogin";
 import AdminDashboard from "./admin/AdminDashboard";
@@ -464,9 +465,9 @@ function HomePage() {
         Origin Philosophy and Values of Society
       </Link>
 
-      <a href="#mission-vision" onClick={closeMenu}>
-        Memorandum &amp; Rules
-      </a>
+      <Link to="/memorandum-rules" onClick={closeMenu}>
+  Memorandum &amp; Rules
+</Link>
     </div>
   </div>
 
@@ -1206,6 +1207,7 @@ function HomePage() {
   );
 }
 
+
 export default function App() {
   return (
     <Routes>
@@ -1214,25 +1216,40 @@ export default function App() {
       <Route path="/gst-consultancy" element={<GSTConsultancyPage />} />
       <Route path="/samuhik-vivah" element={<SamuhikVivahPage />} />
       <Route path="/womens-skill-training" element={<WomensTrainingPage />} />
+
       <Route
-  path="/origin-philosophy"element={<OriginPhilosophyPage />}/>
-  <Route path="/civic-responsibility"element={<CivicResponsibilityPage />}/>
-<Route path="/project-volunteers" element={<ProjectVolunteersPage />}/>
-<Route path="/member-list"element={<MemberListPage />}/>
-<Route path="/executive-members"element={<ExecutiveMembersPage />}/>
+        path="/origin-philosophy"
+        element={<OriginPhilosophyPage />}
+      />
+
+      <Route
+        path="/civic-responsibility"
+        element={<CivicResponsibilityPage />}
+      />
+
+      <Route
+        path="/project-volunteers"
+        element={<ProjectVolunteersPage />}
+      />
+
+      <Route path="/member-list" element={<MemberListPage />} />
+      <Route path="/executive-members" element={<ExecutiveMembersPage />} />
+      <Route path="/memorandum-rules" element={<MemorandumRulesPage />} />
+
       <Route path="/blood-donation-camp" element={<BloodDonationPage />} />
       <Route path="/donate" element={<DonationPage />} />
       <Route path="/join-society" element={<JoinSocietyPage />} />
+
       <Route path="/admin/login" element={<AdminLogin />} />
-<Route path="/admin" element={<AdminDashboard />} />
-<Route path="/admin/enquiries" element={<AdminEnquiries />} />
-<Route path="/admin/reports" element={<AdminReports />} />
-<Route path="/reports" element={<ReportsPage />} />
-<Route
-  path="/admin/private-documents"
-  element={<PrivateDocuments />}
-  
-/>
+      <Route path="/admin" element={<AdminDashboard />} />
+      <Route path="/admin/enquiries" element={<AdminEnquiries />} />
+      <Route path="/admin/reports" element={<AdminReports />} />
+      <Route path="/reports" element={<ReportsPage />} />
+
+      <Route
+        path="/admin/private-documents"
+        element={<PrivateDocuments />}
+      />
 
       <Route
         path="*"
@@ -1247,3 +1264,4 @@ export default function App() {
     </Routes>
   );
 }
+

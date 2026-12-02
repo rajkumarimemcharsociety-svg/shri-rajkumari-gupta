@@ -3639,3 +3639,30 @@ textarea {
   }
 
 }
+
+
+
+/* =====================================
+   LARGER DESKTOP NAVIGATION
+===================================== */
+
+@media (min-width: 781px) {
+  .nav-menu {
+    font-size: 14px;
+    gap: 25px;
+  }
+
+  .nav-menu > a:not(.donate-button),
+  .nav-menu > button,
+  .nav-menu button {
+    font-size: 14px;
+    font-weight: 700;
+    padding-top: 12px;
+    padding-bottom: 12px;
+  }
+
+  .nav-menu .donate-button {
+    font-size: 14px;
+    padding: 13px 20px;
+  }
+}
