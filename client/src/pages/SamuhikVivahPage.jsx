@@ -173,6 +173,129 @@ export default function SamuhikVivahPage() {
         </div>
       </section>
 
+      {/* EXISTING PHOTOGRAPH GALLERY */}
+      <section className="samuhik-content">
+
+        {selectedEvent && (
+          <button
+            className="samuhik-back-button"
+            onClick={closeGallery}
+          >
+            <ArrowLeft size={17} /> All marriage events
+          </button>
+        )}
+
+        <div className="samuhik-section-heading">
+          <div>
+            <span className="samuhik-eyebrow">
+              {selectedEvent ? "EVENT PHOTOGRAPHS" : "OUR JOURNEY"}
+            </span>
+
+            <h2>
+              {currentEvent
+                ? currentEvent.title
+                : "Marriage Events"}
+            </h2>
+
+            <p>
+              {currentEvent
+                ? `Memories from ${currentEvent.date}`
+                : "Choose an event to explore its photographs."}
+            </p>
+          </div>
+        </div>
+
+        {!selectedEvent ? (
+          <div className="samuhik-event-grid">
+            {events.map((event) => {
+              const images = eventPhotos[event.id];
+              const cover = images[0];
+
+              return (
+                <button
+                  type="button"
+                  className="samuhik-event-card"
+                  key={event.id}
+                  onClick={() => setSelectedEvent(event.id)}
+                >
+                  <div className="samuhik-card-image">
+                    {cover ? (
+                      <img
+                        src={cover.src}
+                        alt={cover.alt}
+                        loading="lazy"
+                      />
+                    ) : (
+                      <div className="samuhik-empty-cover">
+                        <Camera size={36} />
+                        <span>Photographs coming soon</span>
+                      </div>
+                    )}
+
+                    <span className="samuhik-event-number">
+                      {event.id.toUpperCase()}
+                    </span>
+                  </div>
+
+                  <div className="samuhik-card-body">
+                    <h3>{event.title}</h3>
+
+                    <p className="samuhik-event-date">
+                      <CalendarDays size={16} />
+                      {event.date}
+                    </p>
+
+                    <div className="samuhik-card-footer">
+                      <span>
+                        {images.length} {images.length === 1 ? "photo" : "photos"}
+                      </span>
+
+                      <span className="samuhik-view-link">
+                        View gallery <ArrowRight size={16} />
+                      </span>
+                    </div>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        ) : photos.length === 0 ? (
+          <div className="samuhik-no-photos">
+            <Camera size={42} />
+            <h3>No photographs found yet</h3>
+            <p>
+              Add this event's photos to
+              {" "}src/assets/samuhik-vivah/{selectedEvent}/
+              {" "}and they will appear here automatically.
+            </p>
+          </div>
+        ) : (
+          <div className="samuhik-photo-grid">
+            {photos.map((photo, index) => (
+              <button
+                type="button"
+                className="samuhik-photo-card"
+                key={photo.src}
+                onClick={() => setActivePhoto(index)}
+                aria-label={`Open photograph ${index + 1}`}
+              >
+                <img
+                  src={photo.src}
+                  alt={photo.alt}
+                  loading="lazy"
+                />
+
+                <span className="samuhik-photo-overlay">
+                  <Camera size={19} />
+                  View photo
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
+      </section>
+
+
       {/* INTRODUCTION TO THE SCHEME */}
       <section className="samuhik-scheme-intro">
         <div className="samuhik-scheme-container">
@@ -720,128 +843,6 @@ export default function SamuhikVivahPage() {
           </section>
 
         </div>
-      </section>
-
-      {/* EXISTING PHOTOGRAPH GALLERY */}
-      <section className="samuhik-content">
-
-        {selectedEvent && (
-          <button
-            className="samuhik-back-button"
-            onClick={closeGallery}
-          >
-            <ArrowLeft size={17} /> All marriage events
-          </button>
-        )}
-
-        <div className="samuhik-section-heading">
-          <div>
-            <span className="samuhik-eyebrow">
-              {selectedEvent ? "EVENT PHOTOGRAPHS" : "OUR JOURNEY"}
-            </span>
-
-            <h2>
-              {currentEvent
-                ? currentEvent.title
-                : "Marriage Events"}
-            </h2>
-
-            <p>
-              {currentEvent
-                ? `Memories from ${currentEvent.date}`
-                : "Choose an event to explore its photographs."}
-            </p>
-          </div>
-        </div>
-
-        {!selectedEvent ? (
-          <div className="samuhik-event-grid">
-            {events.map((event) => {
-              const images = eventPhotos[event.id];
-              const cover = images[0];
-
-              return (
-                <button
-                  type="button"
-                  className="samuhik-event-card"
-                  key={event.id}
-                  onClick={() => setSelectedEvent(event.id)}
-                >
-                  <div className="samuhik-card-image">
-                    {cover ? (
-                      <img
-                        src={cover.src}
-                        alt={cover.alt}
-                        loading="lazy"
-                      />
-                    ) : (
-                      <div className="samuhik-empty-cover">
-                        <Camera size={36} />
-                        <span>Photographs coming soon</span>
-                      </div>
-                    )}
-
-                    <span className="samuhik-event-number">
-                      {event.id.toUpperCase()}
-                    </span>
-                  </div>
-
-                  <div className="samuhik-card-body">
-                    <h3>{event.title}</h3>
-
-                    <p className="samuhik-event-date">
-                      <CalendarDays size={16} />
-                      {event.date}
-                    </p>
-
-                    <div className="samuhik-card-footer">
-                      <span>
-                        {images.length} {images.length === 1 ? "photo" : "photos"}
-                      </span>
-
-                      <span className="samuhik-view-link">
-                        View gallery <ArrowRight size={16} />
-                      </span>
-                    </div>
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-        ) : photos.length === 0 ? (
-          <div className="samuhik-no-photos">
-            <Camera size={42} />
-            <h3>No photographs found yet</h3>
-            <p>
-              Add this event's photos to
-              {" "}src/assets/samuhik-vivah/{selectedEvent}/
-              {" "}and they will appear here automatically.
-            </p>
-          </div>
-        ) : (
-          <div className="samuhik-photo-grid">
-            {photos.map((photo, index) => (
-              <button
-                type="button"
-                className="samuhik-photo-card"
-                key={photo.src}
-                onClick={() => setActivePhoto(index)}
-                aria-label={`Open photograph ${index + 1}`}
-              >
-                <img
-                  src={photo.src}
-                  alt={photo.alt}
-                  loading="lazy"
-                />
-
-                <span className="samuhik-photo-overlay">
-                  <Camera size={19} />
-                  View photo
-                </span>
-              </button>
-            ))}
-          </div>
-        )}
       </section>
 
       {/* FOOTER */}
